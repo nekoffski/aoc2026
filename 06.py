@@ -89,6 +89,6 @@ for swap, sx, sy in product((False, True), (1, -1), (1, -1)):
     }
     if len(shifts) == 1:
         dx, dy = shifts.pop()
-        x, y = orient(local_xy(2026 - 1), swap, sx, sy)
+        x, y = rotate(local_xy(2026 - 1), swap, sx, sy)
         print(x + dx, y + dy)
         break
